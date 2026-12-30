@@ -11,4 +11,4 @@ class Solution:
             else:
                 result.append(False)
         
-        return result
+        return result 
