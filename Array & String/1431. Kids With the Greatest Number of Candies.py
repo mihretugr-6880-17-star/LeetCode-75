@@ -4,7 +4,7 @@ class Solution:
             return []
         num_of_candies = max(candies)
         result = []
-
+ 
         for i in candies:
             if i + extraCandies >= num_of_candies:
                 result.append(True)
